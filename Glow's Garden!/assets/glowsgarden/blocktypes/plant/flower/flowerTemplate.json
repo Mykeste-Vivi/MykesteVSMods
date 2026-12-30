@@ -1,0 +1,68 @@
+{
+  "code": "flowerTemplate",
+  "creativeinventory": {
+    "general": ["*"],
+    "examplemod": ["*"]
+  }
+}{
+  "code": "FlowerTemplate",
+  "class": "BlockPlant",
+  "behaviors": [ { "name": "Unstable" } ],
+  "creativeinventory": {
+    "general": [ "*" ],
+    "GlowsGarden": [ "*" ]
+    "plants": [ "*" ]
+  },
+  "renderpass": "OpaqueNoCull",
+  "shape": { "base": "block/plant/flower/placeholder" },
+  "blockmaterial": "Plant",
+  "randomizeRotations": true,
+  "randomDrawOffset": true,
+  "attributes": {
+    "butterflyFeedByType": {
+      "*": false,
+      "*-9": true
+    },
+    "beeFeedByType": {
+      "*": false,
+      "*-9": true
+    },
+    "sitHeightByType": {
+      "*-4": 0.7,
+      "*-5": 0.9,
+      "*-6": 1.1,
+      "*-7": 1.3,
+      "*-8": 1.5,
+      "*-9": 1.7
+    },
+    "handbook": {
+      "includeByType": {
+        "*-9": true,
+        "*": false
+      }
+    },
+    "overrideRandomDrawOffset": 14
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "sidesolid": {
+    "all": false
+  },
+  "replaceable": 3000,
+  "lightAbsorption": 0,
+  "resistance": 0.5,
+  "sounds": {
+    "place": "block/plant",
+    "break": "block/plant",
+    "hit": "block/plant"
+  },
+  "rainPermeable": false,
+  "collisionbox": null,
+  "materialDensity": 200,
+  "combustibleProps": {
+    "burnTemperature": 600,
+    "burnDuration": 10
+  },
+  "frostable": true
+}

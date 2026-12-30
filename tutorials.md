@@ -7,6 +7,8 @@ For an overview on mods, follow this link.
 
 - [Asset System](https://wiki.vintagestory.at/Modding:Asset_System)
 - [For use later likely, DEBUG](https://wiki.vintagestory.at/Modding:Debugging_Content)
+- [VintageStory JSON Docs](https://apidocs.vintagestory.at/json-docs/index.html)
+- [BlockType Classes](https://wiki.vintagestory.at/Modding:Block_Classes)
 
 ## Content Mods
 

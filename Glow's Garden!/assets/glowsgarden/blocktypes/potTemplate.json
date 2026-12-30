@@ -1,0 +1,40 @@
+{
+  "code": "potTemplate",
+  "class": "BlockFlowerPot",
+  "entityclass": "PlantContainer",
+  "shape": { "base": "shapes/block/placeholder" }, 
+  "textures": { "base": "textures/block/placeholder"},
+  "attributes": {
+		"handbook": { "groupBy": ["groundclayplanter-*"] },
+		"sitHeight": 0.75,
+		"beeFeedByType": {
+			"*-empty": false,
+			"*": true
+		},
+		"butterflyFeedByType": {
+			"*-empty": false,
+			"*": true
+		},
+		"plantContainerSize": "clayboxg",
+		"filledShape": { "base": "apeflowerpots:block/misc/windowbox/claybox1g/full" },
+		"fillHeight": 0.275
+	},
+  "blockmaterial": "ceramic",
+  "creativeinventory": {
+    "general": ["*"],
+    "GlowsGarden": ["*"]
+  },
+  "heldTpIdleAnimation": "holdbothhandslarge", "heldTpUseAnimation": "twohandplaceblock",
+  "replaceable": 0,
+  "resistance": 3,
+  "lightAbsorption": 1,
+  "maxStackSize": 12,
+  "rainPermable": true,
+  "sounds": {
+		"walk": "game:walk/stone",
+		"break": "game:block/ceramicplace",
+		"hit": "game:block/ceramichit",
+		"place": "game:block/ceramicplace"
+  },
+  "materialDensity": 400
+}
