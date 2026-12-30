@@ -1,0 +1,11 @@
+{
+  "type": "content",
+  "modid": "glowsgarden",
+  "name": "Glow's Garden and Pots Mod",
+  "authors": [
+    "Nat @ Mykeste",
+    "Nat @ Glowy"
+  ],
+  "description": "A handful of flowers and flowerpots added to VintageStory for a friend :3",
+  "version": "0.1.0"
+}
