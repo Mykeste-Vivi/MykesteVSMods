@@ -24,6 +24,7 @@ namespace ButcheringHarmonyPatch
         }
     }
 
+    [HarmonyPatchCategory("ButcherPatch.patch.butcheringpatcher")]
     [HarmonyPatch]
     public static class AnimationFieldTranspiler
     {
