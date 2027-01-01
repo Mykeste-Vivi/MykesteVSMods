@@ -1,0 +1,20 @@
+[
+  {
+    "op": "add",
+    "path": "/client/behaviors/-",
+    "value": {
+      "code": "ropetieable"
+    },
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "ropetieable"
+    },
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server"
+  }
+]

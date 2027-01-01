@@ -1,0 +1,8 @@
+[
+  {
+    "op": "remove",
+    "path": "/behaviorConfigs/ropetiable/minGeneration",
+    "file": "game:entities/animal/bird/chicken-adult.json",
+    "side": "Server"
+  }
+]

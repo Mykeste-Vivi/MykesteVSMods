@@ -1,0 +1,14 @@
+{
+  "type": "content",
+  "modid": "ropewildanimals",
+  "name": "Rope Wild Animals",
+  "authors": [
+    "Nat @ Mykeste"
+  ],
+  "description": "A mod that lets you rope wild animals, aka animals at generation 0!",
+  "version": "1.0.0",
+
+  "side" : "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true
+}

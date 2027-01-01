@@ -1,0 +1,8 @@
+[
+  {
+    "op": "remove",
+    "path": "/behaviorConfigs/ropetiable/minGeneration",
+    "file": "game:entities/animal/mammal/hooved/deer-adult.json",
+    "side": "Server"
+  }
+]
