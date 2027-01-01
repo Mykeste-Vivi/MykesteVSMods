@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "butcheringpatcher",
+  "name": "Butchering 1.23-rc1 Patcher",
+  "authors": ["Mykeste <3"],
+  "description": "Patches the typo-not-typo in the Butchering mod.",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.23.0-rc.1",
+    "butchering": "1.14.3"
+  }
+}
