@@ -25,7 +25,7 @@ Which lead to this.
 
 # The actual instructions 
 
-0. This NuGets Mono.Cecil but you can link(In the UniPatcher.csproj) to the one in the VintageStory Lib folder if you don't want to use NuGet for whatever reason.
+0. This NuGets Mono.Cecil but you can link(In the UniPatcher.csproj) to the one in the VintageStory Lib folder if you don't want to use NuGet for whatever reason. ALSOOOO download a .dll viewer so you can actually find the broken API members, I use ILSpy for example.
 
 1. Download the whole bit, yes the entire MonoCecilUnpatcher folder.
 
