@@ -14,10 +14,7 @@
 		"butterflyFeedByType": {
 			"*-empty": false,
 			"*": true
-		},
-		"plantContainerSize": "clayboxg",
-		"filledShape": { "base": "apeflowerpots:block/misc/windowbox/claybox1g/full" },
-		"fillHeight": 0.275
+		}
 	},
   "blockmaterial": "ceramic",
   "creativeinventory": {
