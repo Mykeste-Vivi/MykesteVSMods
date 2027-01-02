@@ -25,13 +25,13 @@ Which lead to this.
 
 # The actual instructions 
 
-0. NuGet Mono.Cecil or link to the one in the VintageStory Lib folder. (It downloads Mono.Cecil by default if you don't want it to do that, link the Mono.Cecil in the VS Lib folder.)
+0. This NuGets Mono.Cecil but you can link(In the UniPatcher.csproj) to the one in the VintageStory Lib folder if you don't want to use NuGet for whatever reason.
 
 1. Download the whole bit, yes the entire MonoCecilUnpatcher folder.
 
 2. Extract your mod-to-be-patched from its ZIP folder.
 
-2. Open the Unipatcher up in your terminal or IDE.
+3. Open the UniPatchers folder up in your terminal or IDE.
 
 4. Use the command `dotnet run -- "<1>" "<2>" "<3>" "<4>" "<5>" "<6>".` Replacing each number with...
 
